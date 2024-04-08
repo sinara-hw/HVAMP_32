@@ -15,11 +15,11 @@ LifeCycleDefinitionGUID=
 RevisionNamingSchemeGUID=
 
 [OutputGroup1]
-Name=Hvamp_32.OutJob
+Name=Hvamp_32_v2.OutJob
 Description=
 TargetOutputMedium=output
 VariantName=[No Variations]
-VariantScope=0
+VariantScope=1
 CurrentConfigurationName=
 TargetPrinter=Brother DCP-L2540DN series
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=0
@@ -27,12 +27,10 @@ OutputMedium1=Print Job
 OutputMedium1_Type=Printer
 OutputMedium1_Printer=
 OutputMedium1_PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
-OutputMedium2=STD +-50V
+OutputMedium2=STD
 OutputMedium2_Type=Publish
-OutputMedium3=+-55V pdf
-OutputMedium3_Type=Publish
-OutputMedium4=output
-OutputMedium4_Type=GeneratedFiles
+OutputMedium3=output
+OutputMedium3_Type=GeneratedFiles
 OutputType1=Schematic Print
 OutputName1=Schematic Prints
 OutputCategory1=Documentation
@@ -40,9 +38,8 @@ OutputDocumentPath1=
 OutputVariantName1=
 OutputEnabled1=0
 OutputEnabled1_OutputMedium1=0
-OutputEnabled1_OutputMedium2=1
+OutputEnabled1_OutputMedium2=0
 OutputEnabled1_OutputMedium3=0
-OutputEnabled1_OutputMedium4=0
 OutputDefault1=0
 PageOptions1=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration1_Name1=OutputConfigurationParameter1
@@ -54,9 +51,8 @@ OutputDocumentPath2=[Project Physical Documents]
 OutputVariantName2=+-55V
 OutputEnabled2=0
 OutputEnabled2_OutputMedium1=0
-OutputEnabled2_OutputMedium2=2
-OutputEnabled2_OutputMedium3=1
-OutputEnabled2_OutputMedium4=0
+OutputEnabled2_OutputMedium2=1
+OutputEnabled2_OutputMedium3=0
 OutputDefault2=0
 PageOptions2=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration2_Name1=OutputConfigurationParameter1
@@ -68,9 +64,8 @@ OutputDocumentPath3=
 OutputVariantName3=
 OutputEnabled3=0
 OutputEnabled3_OutputMedium1=0
-OutputEnabled3_OutputMedium2=3
-OutputEnabled3_OutputMedium3=2
-OutputEnabled3_OutputMedium4=0
+OutputEnabled3_OutputMedium2=2
+OutputEnabled3_OutputMedium3=0
 OutputDefault3=0
 PageOptions3=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.64|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration3_Name1=OutputConfigurationParameter1
@@ -82,9 +77,8 @@ OutputDocumentPath4=
 OutputVariantName4=
 OutputEnabled4=0
 OutputEnabled4_OutputMedium1=0
-OutputEnabled4_OutputMedium2=4
-OutputEnabled4_OutputMedium3=3
-OutputEnabled4_OutputMedium4=0
+OutputEnabled4_OutputMedium2=3
+OutputEnabled4_OutputMedium3=0
 OutputDefault4=0
 PageOptions4=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.64|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration4_Name1=OutputConfigurationParameter1
@@ -96,9 +90,8 @@ OutputDocumentPath5=
 OutputVariantName5=
 OutputEnabled5=0
 OutputEnabled5_OutputMedium1=0
-OutputEnabled5_OutputMedium2=5
-OutputEnabled5_OutputMedium3=4
-OutputEnabled5_OutputMedium4=0
+OutputEnabled5_OutputMedium2=4
+OutputEnabled5_OutputMedium3=0
 OutputDefault5=0
 PageOptions5=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration5_Name1=OutputConfigurationParameter1
@@ -157,7 +150,6 @@ OutputEnabled6=0
 OutputEnabled6_OutputMedium1=0
 OutputEnabled6_OutputMedium2=0
 OutputEnabled6_OutputMedium3=0
-OutputEnabled6_OutputMedium4=0
 OutputDefault6=0
 PageOptions6=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration6_Name1=OutputConfigurationParameter1
@@ -207,11 +199,10 @@ OutputVariantName7=STD
 OutputEnabled7=1
 OutputEnabled7_OutputMedium1=0
 OutputEnabled7_OutputMedium2=0
-OutputEnabled7_OutputMedium3=0
-OutputEnabled7_OutputMedium4=1
+OutputEnabled7_OutputMedium3=1
 OutputDefault7=0
 Configuration7_Name1=OutputConfigurationParameter1
-Configuration7_Item1=Record=PickPlaceView|Units=Imperial|GenerateCSVFormat=False|GenerateTextFormat=True|DocumentPath=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Hvamp_32.PCBDOC
+Configuration7_Item1=Record=PickPlaceView|Units=Metric|GenerateCSVFormat=False|GenerateTextFormat=True|ShowUnits=False|Separator=.|ExcludeFilterParam=True|IncludeVariations=False|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|DifferentFootprints=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:4|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:5|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:7|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:9|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:10|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:15|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#17=Name:Manufacturer1 Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39,Type:0|Column#18=Name:SMD,Fixed:False,Metric:False,Visible:False,Sort:None,Position:56,Type:0|Column#19=Name:ComponentLink3Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27,Type:0|Column#20=Name:Pitch,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50,Type:0|Column#21=Name:CreateDate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:29,Type:0|Column#22=Name:HelpURL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33,Type:0|Column#23=Name:ClassName,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19,Type:0|Column#24=Name:Case,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18,Type:0|Column#25=Name:Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:64,Type:0|Column#26=Name:Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47,Type:0|Column#27=Name:Manufacturer1 ComponentHeight,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37,Type:0|Column#28=Name:Mounted,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40,Type:0|Column#29=Name:Power,Fixed:False,Metric:False,Visible:False,Sort:None,Position:51,Type:0|Column#30=Name:Mounting Technology,Fixed:False,Metric:False,Visible:False,Sort:None,Position:41,Type:0|Column#31=Name:Family,Fixed:False,Metric:False,Visible:False,Sort:None,Position:32,Type:0|Column#32=Name:Part Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:46,Type:0|Column#33=Name:PressFit,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52,Type:0|Column#34=Name:TC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:60,Type:0|Column#35=Name:ComponentLink3URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:28,Type:0|Column#36=Name:Pin Count,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49,Type:0|Column#37=Name:Resistance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53,Type:0|Column#38=Name:Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:62,Type:0|Column#39=Name:Sense,Fixed:False,Metric:False,Visible:False,Sort:None,Position:55,Type:0|Column#40=Name:Table,Fixed:False,Metric:False,Visible:False,Sort:None,Position:59,Type:0|Column#41=Name:ComponentHeight,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22,Type:0|Column#42=Name:Device,Fixed:False,Metric:False,Visible:False,Sort:None,Position:31,Type:0|Column#43=Name:ComponentLink2URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26,Type:0|Column#44=Name:Status,Fixed:False,Metric:False,Visible:False,Sort:None,Position:58,Type:0|Column#45=Name:Manufacturer,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35,Type:0|Column#46=Name:Temperature Range,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61,Type:0|Column#47=Name:Bonding,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17,Type:0|Column#48=Name:Orientation,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42,Type:0|Column#49=Name:Socket,Fixed:False,Metric:False,Visible:False,Sort:None,Position:57,Type:0|Column#50=Name:RoHS,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54,Type:0|Column#51=Name:Component Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21,Type:0|Column#52=Name:PartNumber,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48,Type:0|Column#53=Name:Author,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16,Type:0|Column#54=Name:Manufacturer1 Example,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38,Type:0|Column#55=Name:ComponentLink2Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25,Type:0|Column#56=Name:PackageDescription,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43,Type:0|Column#57=Name:ComponentLink1URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24,Type:0|Column#58=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:63,Type:0|Column#59=Name:LatestRevisionDate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34,Type:0|Column#60=Name:Color,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20,Type:0|Column#61=Name:PackageReference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44,Type:0|Column#62=Name:ComponentLink1Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23,Type:0|Column#63=Name:DatasheetVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:30,Type:0|Column#64=Name:PackageVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45,Type:0|Column#65=Name:Manufacturer Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36,Type:0|DocumentPath=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Hvamp_32.PCBDOC
 OutputType8=Gerber
 OutputName8=Gerber Files
 OutputCategory8=Fabrication
@@ -220,8 +211,7 @@ OutputVariantName8=
 OutputEnabled8=1
 OutputEnabled8_OutputMedium1=0
 OutputEnabled8_OutputMedium2=0
-OutputEnabled8_OutputMedium3=0
-OutputEnabled8_OutputMedium4=2
+OutputEnabled8_OutputMedium3=2
 OutputDefault8=0
 Configuration8_Name1=OutputConfigurationParameter1
 Configuration8_Item1=AddToAllLayerClasses.Set= |AddToAllPlots.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|CentrePlots=False|DrillDrawingSymbol=GraphicsSymbol|DrillDrawingSymbolSize=200000|EmbeddedApertures=True|FilmBorderSize=10000000|FilmXSize=200000000|FilmYSize=160000000|FlashAllFills=False|FlashPadShapes=True|G54OnApertureChange=False|GenerateDRCRulesFile=True|GenerateDRCRulesFile=True|GenerateReliefShapes=True|GenerateReports=True|GerberUnit=Imperial|GerberUnit=Imperial|IncludeUnconnectedMidLayerPads=False|LayerClassesMirror.Set= |LayerClassesPlot.Set= |LeadingAndTrailingZeroesMode=SuppressLeadingZeroes|MaxApertureSize=2500000|MergePadAndRegion=False|MinusApertureTolerance=50|MinusApertureTolerance=50|Mirror.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray|MirrorDrillDrawingPlots=False|MirrorDrillGuidePlots=False|NoRegularPolygons=False|NumberOfDecimals=5|NumberOfDecimals=5|OptimizeChangeLocationCommands=True|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Panelize=False|Plot.Set=SerializeLayerHash.Version~2,ClassName~TPlotLayerStateArray,16973830~1,16973832~1,16973834~1,16777217~1,16777219~1,16777218~1,16777221~1,16842754~1,16842751~1,16973835~1,16973833~1,16973831~1,16908289~1|PlotPositivePlaneLayers=False|PlotUsedDrillDrawingLayerPairs=False|PlotUsedDrillGuideLayerPairs=False|PlusApertureTolerance=50|PlusApertureTolerance=50|Record=GerberView|SoftwareArcs=False|Sorted=False|Sorted=False|DocumentPath=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Hvamp_32.PCBDOC
@@ -233,8 +223,7 @@ OutputVariantName9=
 OutputEnabled9=1
 OutputEnabled9_OutputMedium1=0
 OutputEnabled9_OutputMedium2=0
-OutputEnabled9_OutputMedium3=0
-OutputEnabled9_OutputMedium4=3
+OutputEnabled9_OutputMedium3=3
 OutputDefault9=0
 Configuration9_Name1=OutputConfigurationParameter1
 Configuration9_Item1=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=False|NumberOfDecimals=4|NumberOfUnits=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=SuppressTrailingZeroes|DocumentPath=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Hvamp_32.PCBDOC
@@ -246,24 +235,21 @@ OutputVariantName10=STD
 OutputEnabled10=1
 OutputEnabled10_OutputMedium1=0
 OutputEnabled10_OutputMedium2=0
-OutputEnabled10_OutputMedium3=0
-OutputEnabled10_OutputMedium4=4
+OutputEnabled10_OutputMedium3=4
 OutputDefault10=0
 PageOptions10=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration10_Name1=ColumnNameFormat
 Configuration10_Item1=CaptionAsName
-Configuration10_Name2=Filter
-Configuration10_Item2=545046300E5446696C74657257726170706572000D46696C7465722E416374697665090F46696C7465722E43726974657269610A04000000000000000000
-Configuration10_Name3=General
-Configuration10_Item3=OpenExported=False|AddToProject=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePCBData=False|IncludeVaultData=False|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=|BatchMode=5|FormWidth=950|FormHeight=661|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=<none>
-Configuration10_Name4=GroupOrder
-Configuration10_Item4=Comment=True|Footprint=True
-Configuration10_Name5=OutputConfigurationParameter1
-Configuration10_Item5=??
-Configuration10_Name6=SortOrder
-Configuration10_Item6=Designator=Up|Comment=Up|Footprint=Up
-Configuration10_Name7=VisibleOrder
-Configuration10_Item7=Comment=100|Description=100|Designator=100|Footprint=100|Manufacturer=100|Manufacturer Part Number=100|Manufacturer1 ComponentHeight=100|Manufacturer1 Example=100|Manufacturer1 Part Number=100|Part Description=100|Part Number=100|Quantity=100
+Configuration10_Name2=General
+Configuration10_Item2=OpenExported=False|AddToProject=False|ReportBOMViolationsInMessages=False|ForceFit=False|NotFitted=False|Database=False|DatabasePriority=False|IncludePcbData=False|IncludeVaultData=False|IncludeCloudData=False|IncludeDocumentData=True|IncludeAlternatives=False|ShowExportOptions=True|TemplateFilename=|TemplateVaultGuid=|TemplateItemGuid=|TemplateRevisionGuid=|BatchMode=5|FormWidth=950|FormHeight=661|SupplierProdQty=1|SupplierAutoQty=False|SupplierUseCachedPricing=False|SupplierCurrency=<none>|SolutionsPerItem=1|SuppliersPerSolution=1|ViewType=0|UseDirectApi=False|BomSetName=
+Configuration10_Name3=GroupOrder
+Configuration10_Item3=Comment=True|Footprint=True
+Configuration10_Name4=OutputConfigurationParameter1
+Configuration10_Item4=??
+Configuration10_Name5=SortOrder
+Configuration10_Item5=Designator=Up|Comment=Up|Footprint=Up
+Configuration10_Name6=VisibleOrder
+Configuration10_Item6=Comment=100|Description=100|Designator=100|Footprint=100|Manufacturer=100|Manufacturer Part Number=100|Manufacturer1 ComponentHeight=100|Manufacturer1 Example=100|Manufacturer1 Part Number=100|Part Description=100|Part Number=100|Quantity=100
 OutputType11=Board Stack Report
 OutputName11=Report Board Stack
 OutputCategory11=Fabrication
@@ -271,9 +257,8 @@ OutputDocumentPath11=
 OutputVariantName11=
 OutputEnabled11=1
 OutputEnabled11_OutputMedium1=0
-OutputEnabled11_OutputMedium2=6
+OutputEnabled11_OutputMedium2=5
 OutputEnabled11_OutputMedium3=5
-OutputEnabled11_OutputMedium4=5
 OutputDefault11=0
 PageOptions11=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration11_Name1=OutputConfigurationParameter1
@@ -286,11 +271,10 @@ OutputVariantName12=+-55V
 OutputEnabled12=1
 OutputEnabled12_OutputMedium1=0
 OutputEnabled12_OutputMedium2=0
-OutputEnabled12_OutputMedium3=0
-OutputEnabled12_OutputMedium4=6
+OutputEnabled12_OutputMedium3=6
 OutputDefault12=0
 Configuration12_Name1=OutputConfigurationParameter1
-Configuration12_Item1=Record=PickPlaceView|Units=Imperial|GenerateCSVFormat=False|GenerateTextFormat=True|DocumentPath=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Hvamp_32.PCBDOC
+Configuration12_Item1=Record=PickPlaceView|Units=Metric|GenerateCSVFormat=False|GenerateTextFormat=True|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=True|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|DifferentFootprints=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Manufacturer1 Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39,Type:0|Column#18=Name:SMD,Fixed:False,Metric:False,Visible:False,Sort:None,Position:56,Type:0|Column#19=Name:ComponentLink3Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27,Type:0|Column#20=Name:Pitch,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50,Type:0|Column#21=Name:CreateDate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:29,Type:0|Column#22=Name:HelpURL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33,Type:0|Column#23=Name:ClassName,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19,Type:0|Column#24=Name:Case,Fixed:False,Metric:False,Visible:False,Sort:None,Position:18,Type:0|Column#25=Name:Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:64,Type:0|Column#26=Name:Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47,Type:0|Column#27=Name:Manufacturer1 ComponentHeight,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37,Type:0|Column#28=Name:Mounted,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40,Type:0|Column#29=Name:Power,Fixed:False,Metric:False,Visible:False,Sort:None,Position:51,Type:0|Column#30=Name:Mounting Technology,Fixed:False,Metric:False,Visible:False,Sort:None,Position:41,Type:0|Column#31=Name:Family,Fixed:False,Metric:False,Visible:False,Sort:None,Position:32,Type:0|Column#32=Name:Part Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:46,Type:0|Column#33=Name:PressFit,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52,Type:0|Column#34=Name:TC,Fixed:False,Metric:False,Visible:False,Sort:None,Position:60,Type:0|Column#35=Name:ComponentLink3URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:28,Type:0|Column#36=Name:Pin Count,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49,Type:0|Column#37=Name:Resistance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53,Type:0|Column#38=Name:Sense,Fixed:False,Metric:False,Visible:False,Sort:None,Position:55,Type:0|Column#39=Name:Tolerance,Fixed:False,Metric:False,Visible:False,Sort:None,Position:62,Type:0|Column#40=Name:Table,Fixed:False,Metric:False,Visible:False,Sort:None,Position:59,Type:0|Column#41=Name:ComponentHeight,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22,Type:0|Column#42=Name:Device,Fixed:False,Metric:False,Visible:False,Sort:None,Position:31,Type:0|Column#43=Name:ComponentLink2URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26,Type:0|Column#44=Name:Status,Fixed:False,Metric:False,Visible:False,Sort:None,Position:58,Type:0|Column#45=Name:Manufacturer,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35,Type:0|Column#46=Name:Temperature Range,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61,Type:0|Column#47=Name:Bonding,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17,Type:0|Column#48=Name:Orientation,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42,Type:0|Column#49=Name:Socket,Fixed:False,Metric:False,Visible:False,Sort:None,Position:57,Type:0|Column#50=Name:RoHS,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54,Type:0|Column#51=Name:Component Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21,Type:0|Column#52=Name:PartNumber,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48,Type:0|Column#53=Name:Author,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16,Type:0|Column#54=Name:Manufacturer1 Example,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38,Type:0|Column#55=Name:ComponentLink2Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25,Type:0|Column#56=Name:PackageDescription,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43,Type:0|Column#57=Name:ComponentLink1URL,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24,Type:0|Column#58=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:63,Type:0|Column#59=Name:LatestRevisionDate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34,Type:0|Column#60=Name:Color,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20,Type:0|Column#61=Name:PackageReference,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44,Type:0|Column#62=Name:ComponentLink1Description,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23,Type:0|Column#63=Name:DatasheetVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:30,Type:0|Column#64=Name:PackageVersion,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45,Type:0|Column#65=Name:Manufacturer Part Number,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36,Type:0|DocumentPath=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Hvamp_32.PCBDOC
 OutputType13=BOM_PartType
 OutputName13=Bill of Materials
 OutputCategory13=Report
@@ -298,9 +282,8 @@ OutputDocumentPath13=
 OutputVariantName13=+-55V
 OutputEnabled13=1
 OutputEnabled13_OutputMedium1=0
-OutputEnabled13_OutputMedium2=0
-OutputEnabled13_OutputMedium3=6
-OutputEnabled13_OutputMedium4=7
+OutputEnabled13_OutputMedium2=6
+OutputEnabled13_OutputMedium3=7
 OutputDefault13=0
 PageOptions13=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=0|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 Configuration13_Name1=ColumnNameFormat
@@ -319,7 +302,7 @@ Configuration13_Name7=VisibleOrder
 Configuration13_Item7=Comment=100|Description=100|Designator=100|Footprint=100|Manufacturer=100|Manufacturer Part Number=100|Manufacturer1 ComponentHeight=100|Manufacturer1 Example=100|Manufacturer1 Part Number=100|Part Description=100|Part Number=100|Quantity=100
 
 [PublishSettings]
-OutputFilePath2=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Project Outputs for HVAMP_32\HVAMP_32.PDF
+OutputFilePath2=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\HV_AMP_V2\Project Outputs for HVAMP_32\HVAMP_32v2.PDF
 ReleaseManaged2=0
 OutputBasePath2=Project Outputs for HVAMP_32\
 OutputPathMedia2=
@@ -327,7 +310,7 @@ OutputPathMediaValue2=
 OutputPathOutputer2=[Output Type]
 OutputPathOutputerPrefix2=
 OutputPathOutputerValue2=
-OutputFileName2=HVAMP_32(STD+-50V)
+OutputFileName2=HVAMP_32v2
 OutputFileNameMulti2=
 UseOutputNameForMulti2=0
 OutputFileNameSpecial2=
@@ -346,7 +329,7 @@ ShowComponentParameters2=1
 GlobalBookmarks2=0
 PDFACompliance2=Disabled
 PDFVersion2=Default
-OutputFilePath3=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Project Outputs for HVAMP_32\HVAMP_32.PDF
+OutputFilePath3=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\HV_AMP_V2\Project Outputs for HVAMP_32\
 ReleaseManaged3=0
 OutputBasePath3=Project Outputs for HVAMP_32\
 OutputPathMedia3=
@@ -354,52 +337,23 @@ OutputPathMediaValue3=
 OutputPathOutputer3=[Output Type]
 OutputPathOutputerPrefix3=
 OutputPathOutputerValue3=
-OutputFileName3=HVAMP_32(+-55V)
+OutputFileName3=
 OutputFileNameMulti3=
-UseOutputNameForMulti3=0
+UseOutputNameForMulti3=1
 OutputFileNameSpecial3=
-OpenOutput3=1
-PromptOverwrite3=1
-PublishMethod3=0
-ZoomLevel3=50
-FitSCHPrintSizeToDoc3=1
-FitPCBPrintSizeToDoc3=1
-GenerateNetsInfo3=1
-MarkPins3=1
-MarkNetLabels3=1
-MarkPortsId3=1
-GenerateTOC3=1
-ShowComponentParameters3=1
-GlobalBookmarks3=0
-PDFACompliance3=Disabled
-PDFVersion3=Default
-OutputFilePath4=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Project Outputs for HVAMP_32\
-ReleaseManaged4=0
-OutputBasePath4=Project Outputs for HVAMP_32\
-OutputPathMedia4=
-OutputPathMediaValue4=
-OutputPathOutputer4=[Output Type]
-OutputPathOutputerPrefix4=
-OutputPathOutputerValue4=
-OutputFileName4=
-OutputFileNameMulti4=
-UseOutputNameForMulti4=1
-OutputFileNameSpecial4=
-OpenOutput4=0
+OpenOutput3=0
 
 [GeneratedFilesSettings]
-RelativeOutputPath2=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Project Outputs for HVAMP_32\HVAMP_32.PDF
+RelativeOutputPath2=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\HV_AMP_V2\Project Outputs for HVAMP_32\HVAMP_32v2.PDF
 OpenOutputs2=1
-RelativeOutputPath3=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Project Outputs for HVAMP_32\HVAMP_32.PDF
-OpenOutputs3=1
-RelativeOutputPath4=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\PCB\Project Outputs for HVAMP_32\
-OpenOutputs4=0
-AddToProject4=0
-TimestampFolder4=0
-UseOutputName4=0
-OpenODBOutput4=0
-OpenGerberOutput4=0
-OpenNCDrillOutput4=0
-OpenIPCOutput4=0
-EnableReload4=0
+RelativeOutputPath3=D:\Dropbox\DESIGNS\Sinara_ALTIUM\EEMs\HVAMP_32\HV_AMP_V2\Project Outputs for HVAMP_32\
+OpenOutputs3=0
+AddToProject3=0
+TimestampFolder3=0
+UseOutputName3=0
+OpenODBOutput3=0
+OpenGerberOutput3=0
+OpenNCDrillOutput3=0
+OpenIPCOutput3=0
+EnableReload3=0
 
